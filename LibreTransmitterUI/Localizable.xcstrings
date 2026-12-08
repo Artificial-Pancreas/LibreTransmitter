@@ -1581,6 +1581,18 @@
             "value" : "Sei sicuro di voler cancellare questo CGM?"
           }
         },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このCGMを削除しますか？"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Er du sikker på at du vil slette denne CGM-en?"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1613,8 +1625,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Are you sure you want to delete this CGM?"
+            "state" : "translated",
+            "value" : "Sigur doriți să ștergeți acest senzor de glicemie?"
           }
         },
         "ru" : {
@@ -1655,8 +1667,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Are you sure you want to delete this CGM?"
+            "state" : "translated",
+            "value" : "您确定要删除此 CGM 吗？"
           }
         }
       }
@@ -1750,8 +1762,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Are you sure you want to remove this cgm from loop?"
+            "state" : "translated",
+            "value" : "Sunteți sigur că doriți să eliminați acest senzor de glicemie din Loop?"
           }
         },
         "ru" : {
@@ -3085,6 +3097,12 @@
             "value" : "Impostazioni"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oppsett"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3356,8 +3374,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Credentials"
+            "state" : "translated",
+            "value" : "Hitelesítő adatok"
           }
         },
         "it" : {
@@ -3441,7 +3459,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "密钥"
+            "value" : "证书"
           }
         }
       }
@@ -4499,8 +4517,8 @@
         },
         "ro" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Delete CGM"
+            "state" : "translated",
+            "value" : "Ștergeți senzorul de glicemie"
           }
         },
         "ru" : {
@@ -4542,7 +4560,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "删除CGM数据源"
+            "value" : "删除CGM"
           }
         }
       }
@@ -4887,7 +4905,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ontkoppel de verbinding met andere apps of apparaten met de sensor via bluetooth."
+            "value" : "Ontkoppel de verbinding met andere apps of apparaten met de sensor via Bluetooth."
           }
         },
         "pl" : {
@@ -5012,6 +5030,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fine"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ferdig"
           }
         },
         "nb-NO" : {
@@ -5923,7 +5947,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Khả năng hiển thị thông báo Glucose"
+            "value" : "Hiển thị thông báo đường huyết"
           }
         },
         "zh-Hans" : {
@@ -7218,8 +7242,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Latest Reading"
+            "state" : "translated",
+            "value" : "A legújabb leolvasás"
           }
         },
         "it" : {
@@ -7237,7 +7261,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Laatste meting"
+            "value" : "Laatst gelezen meting"
           }
         },
         "pl" : {
@@ -8608,7 +8632,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De meeste Libre 1 en 2 sensoren worden ondersteund, behalve Noord-Amerika Libre 2; zie readme.md voor details."
+            "value" : "De meeste Libre 1 en 2 sensoren worden ondersteund, behalve de Noord-Amerikaanse Libre 2; zie readme.md voor details."
           }
         },
         "pl" : {
@@ -9301,7 +9325,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buiten US"
+            "value" : "Buiten VS"
           }
         },
         "pl" : {
@@ -9719,7 +9743,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paswoord"
+            "value" : "Wachtwoord"
           }
         },
         "pl" : {
@@ -10665,6 +10689,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Salva"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lagre"
           }
         },
         "nb-NO" : {
@@ -13151,6 +13181,12 @@
             "value" : "U"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E"
+          }
+        },
         "nb-NO" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13440,7 +13476,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "US"
+            "value" : "VS"
           }
         },
         "pl" : {
